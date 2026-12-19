@@ -1,0 +1,28 @@
+{
+  "name": "hassoub",
+  "version": "1.0.0",
+  "description": "Hassoub backend API",
+  "homepage": "https://github.com/FayezMoawad/hassoub#readme",
+  "bugs": {
+    "url": "https://github.com/FayezMoawad/hassoub/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FayezMoawad/hassoub.git"
+  },
+  "license": "ISC",
+  "author": "Fayez Mawad",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
